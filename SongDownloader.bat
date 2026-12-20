@@ -3,6 +3,7 @@ setlocal
 title YouTube Downloader
 
 set "OUT=%USERPROFILE%\Downloads"
+yt-dlp -U
 
 :url
 echo.
